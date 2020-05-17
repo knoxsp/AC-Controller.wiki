@@ -57,3 +57,21 @@ And then recompile the code and program the chip.  You are done!
 Program the dsPIC30F4011 with the provided .hex file.  It will be called something like ACController.hex. Put the negative probe of the volt meter on any of the test points across the top labeled 0v.  They are all connected right now because of the jumper wires you added.
 
 With the positive lead of the volt meter, measure all the test points labeled "GATE". It should alternate -8v & 15v as you go left to right, measuring "GATE" of all 6 isolated supplies.
+
+
+# Testing with Battery Power
+Now we connect your battery pack. It needs to be at least 24V DC, even for testing. It can be up to 400V DC. The IGBTs are rated for 600V, but there are fast voltage changes that use up that extra voltage. It is best to keep the battery voltage at 400V or below. 
+
+We don't need to connect the motor yet.
+
+You should be using a pre-charge contactor with a resistor that charges up the big capacitor within a couple of seconds and a main contactor that does not use any resistor at all. The basics are shown below. But you can add extra fusing, contactors, etc as you wish.
+
+Set your throttle to minimum and power up the controller. You are familiar with what you will see and hear by now.
+
+Connect your voltmeter between U and V terminals, with the setting for AC voltage and as high as your battery pack is - say 200VAC.
+
+Press the throttle and you should see the voltage rise from 0V to some other number. It does not continue to rise since you have no encoder signal. It will only try to run the motor for a short time without an encoder signal. Some versions of the firmware will continue to run at a very slow speed with no encoder signal to show that the controller is working, but the encoder has failed.
+
+This is your fourth milestone. The controller is putting out power signals.
+
+If you have trouble getting any voltage output, check the appendix for troubleshooting.
