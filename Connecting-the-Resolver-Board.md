@@ -5,7 +5,7 @@ See the attached ResolverToEncoder17Pinout.pdf.
 The following goes to the resolver:
 GND (this is optional, but would be connected to the shield of a 7 pin shielded cable).
 
-!EX 
+!EX
 
 EX 
 
