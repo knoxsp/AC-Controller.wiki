@@ -21,10 +21,6 @@ Then you can use the car's +12v auxiliary battery for powering the DC-DC, which 
  I'm putting together a video assembly, but it's not done.  One possible assembly process is here (specifically designed around the 16 tab ring capacitor):
 http://www.instructables.com/id/200kW-AC-Motor-Controller-for-Electric-Car/
 
-
--Paul
-
-
 # Programming the Board
 programming the AC control/driver board:
 
