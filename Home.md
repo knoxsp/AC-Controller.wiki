@@ -2,7 +2,7 @@
 
 This wiki describes the assembly (or at least one possible assembly), testing and running of the Paul Holmes AC Controller board.
 
-**But more of an introduction here, describing the general process...**
+**Bit more of an introduction here, describing the general process...**
 
 The default is to use a hall effect throttle.  You can use either needle nose pliers and a little dab of solder, or a proper crimping tool like this (there may be a cheap chinese equivalent, but I'm not sure):
 https://www.amazon.com/Engineer-PA-09-Micro-Connector-Crimpers/dp/B002AVVO7K
