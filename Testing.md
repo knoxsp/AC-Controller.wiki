@@ -1,17 +1,13 @@
 # Testing The Board
 Testing your newly soldered board:
 
-Connect the 3 current sensors.
+1. Connect the 3 current sensors.
+2. Jumper together J2/J3/J14, J7/J8/J15, and J11/J12/J4 (this disables the desaturation detection circuit, to allow the PWM to get through for testing)
+3. Connect an AVRISP MKii (or some other avr programmer) to J41.  
+4. Attach +24v to J38, and the 24v ground to J39.
 
-Jumper together J2/J3/J14, J7/J8/J15, and J11/J12/J4 (this disables the desaturation detection circuit, to allow the PWM to get through for testing)
+## Program the ATTiny25, as described in []
 
-Connect an AVRISP MKii (or some other avr programmer) to J41.  
-
-Attach +24v to J38, and the 24v ground to J39.  
-Program the ATTiny25 with DC-DC-Converter.hex.  You will need Atmel Studio, which is free, and something like an AVR isp mkii, or some other AVR programmer.
-With power still attached, measure the voltage between each pair of back metal tabs of Q3/Q4, Q5/Q6, Q7/Q8, Q9/Q10, Q11/Q12, Q13/Q14.
-You should get around 24v (+/-) for each measurement.  If you don't, check your soldering!
-Disconnect 24v power.  Remove the AVRISP MKii.
  
 
 Attach PICKit3.  
